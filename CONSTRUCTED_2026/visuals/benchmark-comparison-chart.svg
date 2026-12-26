@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <rect width="1200" height="600" fill="#FAF6EE"/>
+  <text x="600" y="52" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#231F1C" text-anchor="middle">Synthetic Benchmark Comparison: Proposed vs. Naive Baseline</text>
+  <text x="600" y="82" font-family="system-ui, sans-serif" font-size="15" fill="#5C534A" text-anchor="middle">Held-Out (30 Unseen Cases, Frozen 8ecb73d) &amp; 36-Case Suite — Synthetic Software Evaluation Only</text>
+
+  <g font-family="system-ui, sans-serif">
+    <!-- Row 1: Held-Out Teach-Back -->
+    <text x="80" y="160" font-size="18" font-weight="700" fill="#231F1C">Held-Out Teach-Back (n=20)</text>
+    <rect x="380" y="132" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <rect x="380" y="132" width="510" height="24" rx="6" fill="#2D6A4F"/>
+    <text x="900" y="150" font-size="15" font-weight="700" fill="#2D6A4F">85.0% (17/20)</text>
+    <rect x="380" y="164" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <rect x="380" y="164" width="270" height="24" rx="6" fill="#C85A32"/>
+    <text x="665" y="182" font-size="15" font-weight="700" fill="#C85A32">45.0% Baseline (9/20)</text>
+
+    <!-- Row 2: Anti-Stuffing -->
+    <text x="80" y="265" font-size="18" font-weight="700" fill="#231F1C">Anti-Stuffing Rejection (n=3)</text>
+    <rect x="380" y="237" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <rect x="380" y="237" width="600" height="24" rx="6" fill="#2D6A4F"/>
+    <text x="990" y="255" font-size="15" font-weight="700" fill="#2D6A4F">100% (3/3)</text>
+    <rect x="380" y="269" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <text x="395" y="287" font-size="15" font-weight="700" fill="#C85A32">0.0% Baseline (0/3)</text>
+
+    <!-- Row 3: Misconception Recall -->
+    <text x="80" y="370" font-size="18" font-weight="700" fill="#231F1C">Held-Out Misconceptions (n=7)</text>
+    <rect x="380" y="342" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <rect x="380" y="342" width="514" height="24" rx="6" fill="#2D6A4F"/>
+    <text x="905" y="360" font-size="15" font-weight="700" fill="#2D6A4F">85.7% Recall · 100% Precision (TP=6, FP=0, FN=1)</text>
+
+    <!-- Row 4: Math & Recommendations -->
+    <text x="80" y="470" font-size="18" font-weight="700" fill="#231F1C">Circuit Math &amp; Recs (n=10)</text>
+    <rect x="380" y="442" width="600" height="24" rx="6" fill="#E5DCCB"/>
+    <rect x="380" y="442" width="600" height="24" rx="6" fill="#2D6A4F"/>
+    <text x="990" y="460" font-size="15" font-weight="700" fill="#2D6A4F">100% (10/10)</text>
+  </g>
+</svg>

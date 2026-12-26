@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" fill="#FAF6EE"/>
+  <rect x="48" y="48" width="1104" height="804" rx="28" fill="#FFFFFF" stroke="#E5DCCB" stroke-width="3"/>
+  <rect x="88" y="92" width="310" height="44" rx="22" fill="#FDF0EB" stroke="#E07A5F" stroke-width="2"/>
+  <text x="243" y="121" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#C85A32" text-anchor="middle">CONSTRUCTED 2026 EDITION</text>
+  <text x="88" y="235" font-family="system-ui, sans-serif" font-size="68" font-weight="800" fill="#231F1C">SkillSathi</text>
+  <text x="88" y="305" font-family="system-ui, sans-serif" font-size="38" font-weight="700" fill="#C85A32">Learning Intelligence Edition</text>
+  <text x="88" y="370" font-family="system-ui, sans-serif" font-size="26" fill="#5C534A">Beyond correct answers. Towards real understanding.</text>
+  <g transform="translate(88,430)">
+    <rect width="320" height="170" rx="18" fill="#FAF6EE" stroke="#E5DCCB" stroke-width="2"/>
+    <text x="24" y="46" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2D6A4F">1. Diagnose &amp; Catch</text>
+    <text x="24" y="84" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">Identifies V=IR memorization</text>
+    <text x="24" y="112" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">vs causal gaps &amp; misconceptions</text>
+    <text x="24" y="144" font-family="monospace" font-size="16" fill="#C85A32">I = V / R  |  P = VI</text>
+  </g>
+  <g transform="translate(440,430)">
+    <rect width="320" height="170" rx="18" fill="#FAF6EE" stroke="#E5DCCB" stroke-width="2"/>
+    <text x="24" y="46" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2D6A4F">2. Interactive Lab</text>
+    <text x="24" y="84" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">Zero-execution circuit sim</text>
+    <text x="24" y="112" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">0 Ω short-circuit &amp; 0.25 W guard</text>
+    <text x="24" y="144" font-family="monospace" font-size="16" fill="#2D6A4F">100 Ω → 200 Ω halves I</text>
+  </g>
+  <g transform="translate(792,430)">
+    <rect width="320" height="170" rx="18" fill="#FAF6EE" stroke="#E5DCCB" stroke-width="2"/>
+    <text x="24" y="46" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2D6A4F">3. Prove Transfer</text>
+    <text x="24" y="84" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">Explainable concept graph</text>
+    <text x="24" y="112" font-family="system-ui, sans-serif" font-size="17" fill="#5C534A">90% held-out vs 45% baseline</text>
+    <text x="24" y="144" font-family="monospace" font-size="16" fill="#2D6A4F">100% anti-stuffing</text>
+  </g>
+  <text x="88" y="795" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#5C534A">10 Indian Languages + English  ·  ₹0 Offline Demo Mode  ·  MIT Open Source</text>
+</svg>

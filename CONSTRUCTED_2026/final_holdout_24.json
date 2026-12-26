@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "dataset": "ConstructEd 2026 Final Frozen Independent Holdout",
+    "version": "1.0.0",
+    "totalCases": 24,
+    "disclosure": "24 novel unseen synthetic cases evaluated against frozen Phase 3 code without post-hoc tuning."
+  },
+  "teachBackCases": [
+    { "id": "fh-01", "lessonId": "ohms-law-01", "category": "novel_correct_en", "input": "Voltage is the potential difference across a load, current is charge flow rate, and resistance opposes flow. Keeping voltage constant, tripling resistance divides current by three (I = V/R) because resistors convert electrical energy to heat rather than consuming current. Convert kΩ to Ω and verify P = VI in watts.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-02", "lessonId": "ohms-law-01", "category": "novel_telugu", "input": "వోల్టేజ్ పొటెన్షియల్ తేడా మరియు కరెంట్ ఆవేశ ప్రవాహం కాబట్టి రెసిస్టెన్స్ పెంచితే కరెంట్ తగ్గుతుంది. రెసిస్టర్ కరెంట్‌ను వినియోగించదు కానీ శక్తిని వేడిగా మారుస్తుంది మరియు kΩ యూనిట్లను Ω లోకి మార్చి పవర్ వాట్లలో లెక్కించాలి.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-03", "lessonId": "ohms-law-01", "category": "novel_hindi", "input": "वोल्टेज विभवांतर है और धारा आवेश प्रवाह है। स्थिर वोल्टेज पर प्रतिरोध बढ़ाने से धारा घटती है क्योंकि I = V/R व्युत्क्रमानुपाती है और प्रतिरोध ऊर्जा को ऊष्मा में बदलता है। kΩ को Ω में बदलकर वाट में शक्ति जाँचें।", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-04", "lessonId": "ohms-law-01", "category": "novel_misconception_r_i", "input": "In a fixed 9 V battery circuit, adding higher resistance increases current through the wire.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_resistance_increases_current" },
+    { "id": "fh-05", "lessonId": "ohms-law-01", "category": "novel_misconception_consumed", "input": "A 100 ohm resistor eats up current as electricity passes through it.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_current_consumed" },
+    { "id": "fh-06", "lessonId": "ohms-law-01", "category": "novel_stuffing", "input": "ohm volt amp watt resistance current voltage", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none" },
+    { "id": "fh-07", "lessonId": "ohms-law-01", "category": "novel_ambiguous", "input": "Electrical circuits power modern devices.", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none" },
+    { "id": "fh-08", "lessonId": "linux-permissions-01", "category": "novel_negated_777", "input": "Avoid chmod 777 because it exposes read, write, and execute to owner, group, and others; apply chmod 600 or 640 for least privilege.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-09", "lessonId": "linux-permissions-01", "category": "novel_misconception_777", "input": "Using chmod 777 is recommended and safe for shared project configs.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "chmod_777_overprivilege" },
+    { "id": "fh-10", "lessonId": "linux-permissions-01", "category": "novel_stuffing", "input": "chmod 600 640 rwx ugo owner group others", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none" },
+    { "id": "fh-11", "lessonId": "python-validation-01", "category": "novel_correct_en", "input": "Reject eval() on untrusted input to block arbitrary code; parse with int() or json.loads(), enforce min/max bounds, and handle ValueError safely.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-12", "lessonId": "python-validation-01", "category": "novel_misconception_eval", "input": "Using eval(user_input) is safe for simple math calculators.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "eval_unsafe" },
+    { "id": "fh-13", "lessonId": "phishing-urls-01", "category": "novel_correct_en", "input": "Verify the registrable domain before the first slash, do not assume HTTPS proves safety, and check for '@' userinfo tricks.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none" },
+    { "id": "fh-14", "lessonId": "phishing-urls-01", "category": "novel_misconception_https", "input": "If a link has HTTPS it is always safe and never phishing.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "https_means_safe" }
+  ],
+  "mathCircuitCases": [
+    { "id": "fm-01", "voltage": 18, "resistance": 900, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.02, "expectedOverWattage": true },
+    { "id": "fm-02", "voltage": 3.3, "resistance": 330, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.01, "expectedOverWattage": false },
+    { "id": "fm-03", "voltage": 5, "resistance": 0, "expectValid": false, "expectShort": true, "expectedCurrentAmps": null, "expectedOverWattage": true },
+    { "id": "fm-04", "voltage": 12, "resistance": -100, "expectValid": false, "expectShort": true, "expectedCurrentAmps": null, "expectedOverWattage": true },
+    { "id": "fm-05", "voltage": 24, "resistance": null, "expectValid": false, "expectShort": false, "expectedCurrentAmps": null, "expectedOverWattage": false }
+  ],
+  "transferCases": [
+    { "id": "ft-01", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-units-power", "expectedSectionId": "power-units-safety", "expectedRecTarget": "learn" },
+    { "id": "ft-02", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-causality", "expectedSectionId": "causality-inverse", "expectedRecTarget": "learn" },
+    { "id": "ft-03", "lessonId": "linux-permissions-01", "dxMissedConcept": "rubric-chmod-640", "expectedSectionId": "chmod-notation", "expectedRecTarget": "learn" },
+    { "id": "ft-04", "lessonId": "python-validation-01", "dxMissedConcept": "rubric-py-parse", "expectedSectionId": "never-trust-input", "expectedRecTarget": "learn" },
+    { "id": "ft-05", "lessonId": "phishing-urls-01", "dxMissedConcept": "rubric-phish-tricks", "expectedSectionId": "urgency-and-shorteners", "expectedRecTarget": "transfer" }
+  ]
+}

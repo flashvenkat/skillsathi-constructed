@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <rect width="1200" height="620" fill="#FAF6EE"/>
+  <text x="600" y="54" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#231F1C" text-anchor="middle">SkillSathi — Learning Intelligence Architecture</text>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="60" y="110" width="240" height="110" rx="14" fill="#FFFFFF" stroke="#C85A32" stroke-width="2.5"/>
+    <text x="180" y="155" font-size="18" font-weight="700" fill="#231F1C">Next.js 15 App UI</text>
+    <text x="180" y="185" font-size="14" fill="#5C534A">10 Indic Langs + EN</text>
+
+    <rect x="360" y="110" width="260" height="110" rx="14" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2.5"/>
+    <text x="490" y="155" font-size="18" font-weight="700" fill="#231F1C">Adaptive Engine</text>
+    <text x="490" y="185" font-size="14" fill="#5C534A">Diagnostic + Session Isolation</text>
+
+    <rect x="680" y="110" width="260" height="110" rx="14" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2.5"/>
+    <text x="810" y="155" font-size="18" font-weight="700" fill="#231F1C">Concept Graph &amp; Recs</text>
+    <text x="810" y="185" font-size="14" fill="#5C534A">6-Field Explainable Rationale</text>
+
+    <rect x="200" y="290" width="320" height="110" rx="14" fill="#FDF0EB" stroke="#C85A32" stroke-width="2.5"/>
+    <text x="360" y="335" font-size="18" font-weight="700" fill="#C85A32">Zero-Execution Simulators</text>
+    <text x="360" y="365" font-size="14" fill="#5C534A">Ohm's Law Circuit Lab · Linux · Python · Phishing</text>
+
+    <rect x="580" y="290" width="340" height="110" rx="14" fill="#EDF5F0" stroke="#2D6A4F" stroke-width="2.5"/>
+    <text x="750" y="335" font-size="18" font-weight="700" fill="#2D6A4F">Deterministic Rubric &amp; Prism</text>
+    <text x="750" y="365" font-size="14" fill="#5C534A">Anti-Stuffing (0) · Selective Clearing</text>
+
+    <rect x="360" y="460" width="480" height="100" rx="14" fill="#231F1C"/>
+    <text x="600" y="505" font-size="18" font-weight="700" fill="#FAF6EE">Learning Analytics &amp; 7-Day Planner</text>
+    <text x="600" y="532" font-size="14" fill="#DFD5C8">Measured Pre→Post Delta vs Estimated Mastery Tier</text>
+  </g>
+</svg>

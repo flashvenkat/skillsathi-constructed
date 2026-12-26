@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: skillsathi-constructed
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SARVAM_LIVE_ENABLED
+        value: "false"
+      - key: SARVAM_KILL_SWITCH
+        value: "false"
+      - key: SARVAM_MAX_GLOBAL_LIVE_CALLS
+        value: "50"
+      - key: SARVAM_API_KEY
+        sync: false
+      - key: DEMO_ACCESS_CODE
+        sync: false
+      - key: DEMO_SESSION_SECRET
+        sync: false
+      - key: SARVAM_PYTHON_BIN
+        value: /opt/venv-sarvam-tts/bin/python

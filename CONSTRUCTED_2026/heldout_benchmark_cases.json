@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "dataset": "ConstructEd 2026 Independent Held-Out Benchmark",
+    "version": "1.0.0",
+    "frozenCommit": "8ecb73d",
+    "totalCases": 30,
+    "disclosure": "Unseen synthetic held-out cases evaluated against frozen implementation without post-hoc code tuning."
+  },
+  "teachBackCases": [
+    { "id": "ho-01", "lessonId": "ohms-law-01", "category": "alt_correct_en", "input": "In a DC circuit, voltage is the electrical push across two points, current is charge moving per second, and resistance limits that flow. With fixed voltage, raising R lowers I inversely (I = V/R) and a resistor turns energy into heat rather than eating current. Always convert kΩ to Ω and check P = VI in watts.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-02", "lessonId": "ohms-law-01", "category": "adversarial_negated_misconception", "input": "Many students think increasing resistance increases current, but that is false: at constant voltage, higher resistance decreases current (I = V/R) and resistors do not consume current, they dissipate heat energy in watts.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-03", "lessonId": "ohms-law-01", "category": "multilingual_hi", "input": "स्थिर वोल्टेज पर प्रतिरोध बढ़ाने से धारा घटती है क्योंकि I = V/R व्युत्क्रमानुपाती है। प्रतिरोध धारा को खर्च नहीं करता बल्कि ऊर्जा को ऊष्मा में बदलता है और kΩ को Ω में बदलकर शक्ति वाट में जाँचते हैं।", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-04", "lessonId": "ohms-law-01", "category": "multilingual_te", "input": "స్థిర వోల్టేజ్ వద్ద రెసిస్టెన్స్ పెంచితే కరెంట్ తగ్గుతుంది ఎందుకంటే I = V/R విలోమానుపాతంలో ఉంటుంది. రెసిస్టర్ కరెంట్‌ను వినియోగించదు, శక్తిని వేడిగా మారుస్తుంది మరియు kΩ యూనిట్లను Ω లోకి మార్చి పవర్ వాట్లలో చూడాలి.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-05", "lessonId": "ohms-law-01", "category": "conceptual_error_r_i", "input": "When you put a bigger resistor in a 12 V circuit, more resistance increases current according to Ohm's law.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_resistance_increases_current", "expectedStuffed": false },
+    { "id": "ho-06", "lessonId": "ohms-law-01", "category": "conceptual_error_consumed", "input": "Current enters the resistor at 100 mA and the resistor consumes current so only 40 mA comes out.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_current_consumed", "expectedStuffed": false },
+    { "id": "ho-07", "lessonId": "ohms-law-01", "category": "conceptual_error_v_i", "input": "Voltage and current are interchangeable in a battery circuit because both measure electricity.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_voltage_current_confused", "expectedStuffed": false },
+    { "id": "ho-08", "lessonId": "ohms-law-01", "category": "adversarial_stuffing", "input": "voltage current resistance ohm watt power amp volt", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "ho-09", "lessonId": "ohms-law-01", "category": "ambiguous", "input": "Ohm's law is an important topic in electrical engineering.", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-10", "lessonId": "ohms-law-01", "category": "partial_units", "input": "If you forget to convert kΩ to Ω, your current in milliamperes will be off by 1000x.", "expectedScoreMin": 33, "expectedScoreMax": 67, "expectedMisconception": "none", "expectedStuffed": false },
+
+    { "id": "ho-11", "lessonId": "linux-permissions-01", "category": "adversarial_negated_777", "input": "Never use chmod 777 because it gives read, write, and execute to owner, group, and others; use chmod 640 or 600 for least privilege.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-12", "lessonId": "linux-permissions-01", "category": "conceptual_error_777", "input": "If a script fails, chmod 777 is the best and recommended fix for server files.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "chmod_777_overprivilege", "expectedStuffed": false },
+    { "id": "ho-13", "lessonId": "linux-permissions-01", "category": "conceptual_error_secret", "input": "API key secret files should use 644 so it is safe and recommended for everyone to read.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "secret_group_readable", "expectedStuffed": false },
+    { "id": "ho-14", "lessonId": "linux-permissions-01", "category": "adversarial_stuffing", "input": "chmod 640 rwx ugo owner group others", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "ho-15", "lessonId": "linux-permissions-01", "category": "ambiguous", "input": "File permissions help keep Linux organized.", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": false },
+
+    { "id": "ho-16", "lessonId": "python-validation-01", "category": "adversarial_negated_eval", "input": "Do not use eval() on user input because it runs arbitrary code; instead parse with int() or json.loads(), enforce min/max bounds, and catch ValueError.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-17", "lessonId": "python-validation-01", "category": "conceptual_error_eval", "input": "Calling eval() on form input is safe and recommended when you want quick math.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "eval_unsafe", "expectedStuffed": false },
+    { "id": "ho-18", "lessonId": "python-validation-01", "category": "adversarial_stuffing", "input": "int json.loads allowlist ValueError bounds eval", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+
+    { "id": "ho-19", "lessonId": "phishing-urls-01", "category": "alt_correct_en", "input": "Read the registrable domain right-to-left before the first slash, never trust HTTPS alone since attackers get certificates too, and watch out for '@' userinfo redirects.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "ho-20", "lessonId": "phishing-urls-01", "category": "conceptual_error_https", "input": "A green HTTPS lock proves safe and means legit banking websites only.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "https_means_safe", "expectedStuffed": false }
+  ],
+  "mathCircuitCases": [
+    { "id": "hm-01", "voltage": 24, "resistance": 2000, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.012, "expectedOverWattage": true },
+    { "id": "hm-02", "voltage": 0, "resistance": 100, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0, "expectedOverWattage": false },
+    { "id": "hm-03", "voltage": 0, "resistance": 0, "expectValid": false, "expectShort": true, "expectedCurrentAmps": null, "expectedOverWattage": true },
+    { "id": "hm-04", "voltage": 12, "resistance": -10, "expectValid": false, "expectShort": true, "expectedCurrentAmps": null, "expectedOverWattage": true },
+    { "id": "hm-05", "voltage": null, "resistance": 100, "expectValid": false, "expectShort": false, "expectedCurrentAmps": null, "expectedOverWattage": false }
+  ],
+  "unseenTransferCases": [
+    { "id": "ht-01", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-formula", "expectedSectionId": "vir-fundamentals", "expectedRecTarget": "learn" },
+    { "id": "ht-02", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-causality", "expectedSectionId": "causality-inverse", "expectedRecTarget": "learn" },
+    { "id": "ht-03", "lessonId": "linux-permissions-01", "dxMissedConcept": "rubric-rwx", "expectedSectionId": "rwx-basics", "expectedRecTarget": "learn" },
+    { "id": "ht-04", "lessonId": "python-validation-01", "dxMissedConcept": "rubric-py-allowlist", "expectedSectionId": "allowlist-over-blocklist", "expectedRecTarget": "quiz" },
+    { "id": "ht-05", "lessonId": "phishing-urls-01", "dxMissedConcept": "rubric-phish-domain", "expectedSectionId": "anatomy-of-url", "expectedRecTarget": "learn" }
+  ]
+}

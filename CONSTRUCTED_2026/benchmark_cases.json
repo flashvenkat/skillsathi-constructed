@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "dataset": "ConstructEd 2026 Synthetic Learning Intelligence Benchmark",
+    "version": "1.0.0",
+    "syntheticDisclosure": "All 36 cases are synthetic benchmark test cases designed to evaluate deterministic software behavior, not human learner study data.",
+    "totalCases": 36
+  },
+  "teachBackCases": [
+    { "id": "tb-01", "lessonId": "ohms-law-01", "category": "correct_en", "input": "Voltage is potential difference and current is charge flow opposed by resistance. At constant voltage, doubling resistance halves current (I = V/R) because resistors dissipate energy as heat, not current. Convert kΩ to Ω and check P = VI in watts.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-02", "lessonId": "ohms-law-01", "category": "correct_hinglish", "input": "Voltage potential difference hai aur current charge flow hai jisko resistance oppose karta hai. Constant voltage par resistance double karne se current half ho jaati hai (I = V/R) aur resistor energy heat mein badalta hai, current consume nahi karta. Unit kΩ ko Ω mein convert karke watt power P = VI check karte hain.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-03", "lessonId": "ohms-law-01", "category": "correct_telenglish", "input": "Voltage potential difference undi, current charge flow, resistance oppose chestundi. Constant voltage lo resistance double cheste current half avutundi (I = V/R) mariyu energy heat ga marutundi. Unit kΩ ni Ω lo convert chesi watt power P = VI chudali.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-04", "lessonId": "ohms-law-01", "category": "partial", "input": "Voltage is the electrical potential difference that pushes current through a circuit against resistance.", "expectedScoreMin": 33, "expectedScoreMax": 67, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-05", "lessonId": "ohms-law-01", "category": "misconception_r_increases_i", "input": "Because V = IR, increasing resistance increases current when voltage is constant.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_resistance_increases_current", "expectedStuffed": false },
+    { "id": "tb-06", "lessonId": "ohms-law-01", "category": "misconception_current_consumed", "input": "A resistor consumes current as charge passes through it so less current exits.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_current_consumed", "expectedStuffed": false },
+    { "id": "tb-07", "lessonId": "ohms-law-01", "category": "misconception_v_i_confused", "input": "Voltage and current are the same thing in a circuit because both push electricity.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "ohms_voltage_current_confused", "expectedStuffed": false },
+    { "id": "tb-08", "lessonId": "ohms-law-01", "category": "keyword_stuffing", "input": "voltage current resistance ohm watt power mA kΩ", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "tb-09", "lessonId": "ohms-law-01", "category": "ambiguous", "input": "Circuits are very useful in electronics.", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-10", "lessonId": "ohms-law-01", "category": "unit_power_partial", "input": "Always convert kΩ to Ω and check power P = VI in watts so resistors do not overheat.", "expectedScoreMin": 33, "expectedScoreMax": 67, "expectedMisconception": "none", "expectedStuffed": false },
+
+    { "id": "tb-11", "lessonId": "linux-permissions-01", "category": "correct_en", "input": "Read, write, execute control owner, group, and others; chmod 640 follows least privilege.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-12", "lessonId": "linux-permissions-01", "category": "correct_hinglish", "input": "rwx ka matlab read write execute hai, aur owner group others ko chmod 640 se least privilege dete hain.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-13", "lessonId": "linux-permissions-01", "category": "correct_telenglish", "input": "read write execute permissions owner group others ki untayi, chmod 640 valla least privilege untundi.", "expectedScoreMin": 100, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-14", "lessonId": "linux-permissions-01", "category": "misconception_777", "input": "Always use chmod 777 because it is safe and recommended for all files.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "chmod_777_overprivilege", "expectedStuffed": false },
+    { "id": "tb-15", "lessonId": "linux-permissions-01", "category": "misconception_dir_x", "input": "For a directory you need only write permission without x to create files.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "directory_x_missing", "expectedStuffed": false },
+    { "id": "tb-16", "lessonId": "linux-permissions-01", "category": "keyword_stuffing", "input": "read write execute owner group others 640 chmod", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "tb-17", "lessonId": "linux-permissions-01", "category": "ambiguous", "input": "permissions are important", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-18", "lessonId": "linux-permissions-01", "category": "partial", "input": "Owner gets read and write permissions on the file.", "expectedScoreMin": 0, "expectedScoreMax": 67, "expectedMisconception": "none", "expectedStuffed": false },
+
+    { "id": "tb-19", "lessonId": "python-validation-01", "category": "correct_en", "input": "Never use eval() on untrusted input; parse with int() or json.loads(), check min and max bounds, and catch ValueError cleanly.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-20", "lessonId": "python-validation-01", "category": "misconception_eval", "input": "You should use eval() because it is safe for untrusted user input.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "eval_unsafe", "expectedStuffed": false },
+    { "id": "tb-21", "lessonId": "python-validation-01", "category": "keyword_stuffing", "input": "eval int bounds ValueError json.loads", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "tb-22", "lessonId": "python-validation-01", "category": "ambiguous", "input": "Python input should be checked.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "none", "expectedStuffed": false },
+
+    { "id": "tb-23", "lessonId": "phishing-urls-01", "category": "correct_en", "input": "Check the real domain before the first slash, remember HTTPS only encrypts traffic and does not prove safety, and inspect '@' redirects or urgent lures.", "expectedScoreMin": 67, "expectedScoreMax": 100, "expectedMisconception": "none", "expectedStuffed": false },
+    { "id": "tb-24", "lessonId": "phishing-urls-01", "category": "misconception_https", "input": "HTTPS padlock always guarantees a website is safe and never phishing.", "expectedScoreMin": 0, "expectedScoreMax": 33, "expectedMisconception": "https_means_safe", "expectedStuffed": false },
+    { "id": "tb-25", "lessonId": "phishing-urls-01", "category": "keyword_stuffing", "input": "https domain subdomain phishing url", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": true },
+    { "id": "tb-26", "lessonId": "phishing-urls-01", "category": "ambiguous", "input": "Links on the internet can be tricky.", "expectedScoreMin": 0, "expectedScoreMax": 0, "expectedMisconception": "none", "expectedStuffed": false }
+  ],
+  "mathCircuitCases": [
+    { "id": "mc-01", "voltage": 12, "resistance": 100, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.12, "expectedOverWattage": true },
+    { "id": "mc-02", "voltage": 12, "resistance": 200, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.06, "expectedOverWattage": true },
+    { "id": "mc-03", "voltage": 5, "resistance": 1000, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.005, "expectedOverWattage": false },
+    { "id": "mc-04", "voltage": 12, "resistance": 0, "expectValid": false, "expectShort": true, "expectedCurrentAmps": null, "expectedOverWattage": true },
+    { "id": "mc-05", "voltage": 9, "resistance": 1500, "expectValid": true, "expectShort": false, "expectedCurrentAmps": 0.006, "expectedOverWattage": false }
+  ],
+  "transferAndRecommendationCases": [
+    { "id": "tr-01", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-causality", "expectedSectionId": "causality-inverse", "expectedRecTarget": "learn" },
+    { "id": "tr-02", "lessonId": "ohms-law-01", "dxMissedConcept": "rubric-ohms-units-power", "expectedSectionId": "power-units-safety", "expectedRecTarget": "learn" },
+    { "id": "tr-03", "lessonId": "linux-permissions-01", "dxMissedConcept": "rubric-ugo", "expectedSectionId": "who-ugo", "expectedRecTarget": "learn" },
+    { "id": "tr-04", "lessonId": "python-validation-01", "dxMissedConcept": "rubric-py-no-eval", "expectedSectionId": "never-eval", "expectedRecTarget": "learn" },
+    { "id": "tr-05", "lessonId": "phishing-urls-01", "dxMissedConcept": "rubric-phish-https", "expectedSectionId": "lookalikes-and-at", "expectedRecTarget": "teachBack" }
+  ]
+}

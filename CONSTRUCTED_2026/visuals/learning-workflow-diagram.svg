@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <rect width="1200" height="540" fill="#FAF6EE"/>
+  <text x="600" y="50" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#231F1C" text-anchor="middle">10-Step Closed-Loop Learning Intelligence Workflow</text>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="50" y="100" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#C85A32" stroke-width="2"/>
+    <text x="150" y="142" font-size="16" font-weight="700" fill="#231F1C">1. Diagnostic</text>
+    <text x="150" y="168" font-size="13" fill="#5C534A">3-Q Pre-Check + Hints</text>
+
+    <rect x="275" y="100" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#C85A32" stroke-width="2"/>
+    <text x="375" y="142" font-size="16" font-weight="700" fill="#231F1C">2. Concept Graph</text>
+    <text x="375" y="168" font-size="13" fill="#5C534A">Explainable Gap Plan</text>
+
+    <rect x="500" y="100" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="600" y="142" font-size="16" font-weight="700" fill="#231F1C">3. Focused Lesson</text>
+    <text x="600" y="168" font-size="13" fill="#5C534A">Priority Sections First</text>
+
+    <rect x="725" y="100" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="825" y="142" font-size="16" font-weight="700" fill="#231F1C">4. Circuit Lab</text>
+    <text x="825" y="168" font-size="13" fill="#5C534A">Interactive I = V/R Test</text>
+
+    <rect x="950" y="100" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#C85A32" stroke-width="2"/>
+    <text x="1050" y="142" font-size="16" font-weight="700" fill="#231F1C">5. Teach-Back</text>
+    <text x="1050" y="168" font-size="13" fill="#5C534A">Explain in Own Words</text>
+
+    <rect x="160" y="280" width="240" height="105" rx="12" fill="#FDF0EB" stroke="#C85A32" stroke-width="2"/>
+    <text x="280" y="325" font-size="16" font-weight="700" fill="#C85A32">6. Misconception Guard</text>
+    <text x="280" y="352" font-size="13" fill="#5C534A">Catch &amp; Selective Clear</text>
+
+    <rect x="480" y="280" width="240" height="105" rx="12" fill="#EDF5F0" stroke="#2D6A4F" stroke-width="2"/>
+    <text x="600" y="325" font-size="16" font-weight="700" fill="#2D6A4F">7. Quiz &amp; Transfer</text>
+    <text x="600" y="352" font-size="13" fill="#5C534A">Unfamiliar Scenarios</text>
+
+    <rect x="800" y="280" width="240" height="105" rx="12" fill="#231F1C"/>
+    <text x="920" y="325" font-size="16" font-weight="700" fill="#FAF6EE">8. Impact &amp; Plan</text>
+    <text x="920" y="352" font-size="13" fill="#DFD5C8">Pre→Post Delta + 7-Day</text>
+  </g>
+</svg>
